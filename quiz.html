@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>quiz</title>
+	<link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+	<div class="container">
+	<h1>quiz competition</h1>
+	<div class="quest">
+     <p id="question">question here</p>
+     <div class="option">
+     	<button id="opt1" onclick="checkanswer(this.innerText,this)">option1</button>
+        <button id="opt2" onclick="checkanswer(this.innerText,this)">option2</button>
+        <button id="opt3" onclick="checkanswer(this.innerText,this)">option3</button>
+        <button id="opt4" onclick="checkanswer(this.innerText,this)">option4</button>
+     </div>
+ </div>
+<p id="score">score :0</p>
+<button id="next">next</button>
+<button id="restart">restart</button>
+</div>
+<script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+.container{
+	background-color: white;
+	text-align: center;
+	max-width: 1000px;
+	margin: 40px auto;
+	padding: 20px;
+}
+h1{
+	color:red;
+	background-color:black;
+	text-align: center;
+	margin: 10px;
+	padding: 5px;
+}
+.quest{
+	background-color: lightblue;
+	display: block;
+	max-width: 800px;
+	padding: 8px;
+	margin:10px auto;
+}
+.option{
+	background-color:yellow;
+	color: white;
+	display:flex;
+	flex-wrap:wrap ;
+	gap: 10px;
+    justify-content: center;
+
+}
+.option button{
+	width: 45%;
+	padding: 10px;
+	border-radius: 8px;
+	border: none;
+	font-size: 24px;
+	cursor: pointer;
+	transition: 0.3s;
+	background-color: blue;
+}
+#score{
+	color:white;
+	background-color: green;
+	font-size: 28px;
+	text-align: center;
+}
+#next,#restart{
+	display: inline-block;
+	background-color: blue;
+	color: white;
+	font-size: 28px;
+	padding: 8px;
+	text-align: center;
+	transition: 0.3s;
+}
+
+.option button:hover{
+	color: blue;
+	background-color: white;
+}
